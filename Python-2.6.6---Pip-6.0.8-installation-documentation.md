@@ -17,7 +17,7 @@ __Installation for windows is as follows:__
 + Make cool stuff (Wesley can give you tools now)
 
 _Win Notes:_
-If you plan on using a computer provided by DePaul University, let me (Wesley Bondie) know so that we can make sure you get past all of the administrator access goodness. __If you use a 32 bit machine, let me know, I can make you a special installer, since you're a special person.__
+If you plan on using a computer provided by DePaul University, let me (Wesley Bondie) know so that we can make sure you get past all of the administrator access goodness. __If you use a 32 bit machine, let me know, I can make you a special installer, since you're special.__ :heart: 
 
 ###OSX
 _OSX comes with python installed. When you bought your computer, I bet you didn't know you were already that awesome. Our install process makes this only one click away._  :neckbeard:
