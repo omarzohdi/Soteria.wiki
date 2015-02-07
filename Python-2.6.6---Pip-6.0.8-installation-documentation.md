@@ -28,7 +28,7 @@ __Main Files__
 __Installation for OSX is as follows:__
 + Navigate to the latest Git commit folder __"TechArt/ExternalTools/pipeline_setup"__
 + Choose the appropriate operating system (__mac__)
-+ In the installers folder, install everything using __osx_install.sh__
++ In the installers folder, install everything using __osx_install.sh__ by using __open with: utilities/terminal__
 + Make cool stuff (Wesley can give you tools now)
 
 _OSX Notes:_
